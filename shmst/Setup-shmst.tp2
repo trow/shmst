@@ -1,0 +1,812 @@
+BACKUP ~shmst\backup~ 
+AUTHOR ~bp_c_c@hotmail.com~ 
+LANGUAGE ~Chinese(Simplified)~ ~chs~ ~shmst\chs\setup.tra~ 
+
+
+BEGIN @001 // shmst Kit 
+
+ADD_KIT ~shmst~ 
+~shmst             1 1 1 1 1 1 1 1~
+~shmst 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1~
+~shmst             10      10      10      10       13       10~
+~shmst             -3      -3      -3      -3       -3       -3~
+~shmst             0       0       0       0       0       0~
+~shmst             0       0       0       0       0       0~
+~shmst             0       0       0       0       1       0       0       0       0~
+~shmst             0       0       0       0       0       0~
+~shmst\shmst\shmst.2DA~
+~K_D_H~
+~0x00200000 11~
+~shmst~
+~* * * BAG29 * * * * * * * * * * POTN52,5 POTN04,2 POTN14,5 SLNG05 * STAF20~
+ SAY @002
+ SAY @003
+ SAY @004
+
+COPY ~shmst\shmst\shmst.2DA~ ~override\shmst.2DA~ 
+
+COPY ~shmst\shmst\Lushmst.2DA~ ~override\lushmst.2DA~ 
+
+/////////////////////特技特性高阶/////////////////////////
+
+COPY ~shmst\shmst\bi01.SPL~ ~override\bi01.SPL~ 
+  SAY NAME1 @005
+  SAY NAME2 @005
+  SAY UNIDENTIFIED_DESC @005
+  SAY DESC @005
+
+COPY ~shmst\shmst\bi02.spl~ ~override\bi02.spl~
+  SAY NAME1 @006
+  SAY NAME2 @006
+  SAY UNIDENTIFIED_DESC @006
+  SAY DESC @006
+
+COPY ~shmst\shmst\bi03.spl~ ~override\bi03.spl~
+  SAY NAME1 @007
+  SAY NAME2 @007
+  SAY UNIDENTIFIED_DESC @007
+  SAY DESC @007
+  
+COPY ~shmst\shmst\bi04.spl~ ~override\bi04.spl~
+  SAY NAME1 @008
+  SAY NAME2 @008
+  SAY UNIDENTIFIED_DESC @008
+  SAY DESC @008
+
+COPY ~shmst\shmst\bi05.spl~ ~override\bi05.spl~
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY UNIDENTIFIED_DESC @009
+  SAY DESC @009
+
+COPY ~shmst\shmst\bi06.spl~ ~override\bi06.spl~
+  SAY NAME1 @010
+  SAY NAME2 @010
+  SAY UNIDENTIFIED_DESC @010
+  SAY DESC @010
+
+COPY ~shmst\shmst\bi07.spl~ ~override\bi07.spl~
+  SAY NAME1 @011
+  SAY NAME2 @011
+  SAY UNIDENTIFIED_DESC @011
+  SAY DESC @011
+
+COPY ~shmst\shmst\bi08.spl~ ~override\bi08.spl~
+  SAY NAME1 @012
+  SAY NAME2 @012
+  SAY UNIDENTIFIED_DESC @013
+  SAY DESC @013
+
+COPY ~shmst\shmst\bi09.spl~ ~override\bi09.spl~
+  SAY NAME1 @014
+  SAY NAME2 @014
+  SAY UNIDENTIFIED_DESC @015
+  SAY DESC @015
+
+COPY ~shmst\shmst\bi10.spl~ ~override\bi10.spl~
+  SAY NAME1 @016
+  SAY NAME2 @016
+  SAY UNIDENTIFIED_DESC @017
+  SAY DESC @017
+
+COPY ~shmst\shmst\bi11.spl~ ~override\bi11.spl~
+  SAY NAME1 @018
+  SAY NAME2 @018
+  SAY UNIDENTIFIED_DESC @019
+  SAY DESC @019
+
+COPY ~shmst\shmst\bi12.spl~ ~override\bi12.spl~
+  SAY NAME1 @020
+  SAY NAME2 @020
+  SAY UNIDENTIFIED_DESC @021
+  SAY DESC @021
+
+COPY ~shmst\shmst\bi13.spl~ ~override\bi13.spl~
+  SAY NAME1 @022
+  SAY NAME2 @022
+  SAY UNIDENTIFIED_DESC @023
+  SAY DESC @023
+
+COPY ~shmst\shmst\bi14.spl~ ~override\bi14.spl~
+  SAY NAME1 @024
+  SAY NAME2 @024
+  SAY UNIDENTIFIED_DESC @025
+  SAY DESC @025
+
+COPY ~shmst\shmst\bi15.spl~ ~override\bi15.spl~
+  SAY NAME1 @026
+  SAY NAME2 @026
+  SAY UNIDENTIFIED_DESC @027
+  SAY DESC @027
+
+COPY ~shmst\shmst\bi16.spl~ ~override\bi16.spl~
+  SAY NAME1 @028
+  SAY NAME2 @028
+  SAY UNIDENTIFIED_DESC @028
+  SAY DESC @028
+
+COPY ~shmst\shmst\bi17.spl~ ~override\bi17.spl~
+  SAY NAME1 @051
+  SAY NAME2 @051
+  SAY UNIDENTIFIED_DESC @052
+  SAY DESC @052
+
+COPY ~shmst\shmst\bi18.spl~ ~override\bi18.spl~
+  SAY NAME1 @053
+  SAY NAME2 @053
+  SAY UNIDENTIFIED_DESC @054
+  SAY DESC @054
+
+////////////////////物品///////////////////////////
+
+COPY ~shmst\shmst\biw211.itm~ ~override\biw211.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw212.itm~ ~override\biw212.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw221.itm~ ~override\biw221.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw222.itm~ ~override\biw222.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw231.itm~ ~override\biw231.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw232.itm~ ~override\biw232.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw311.itm~ ~override\biw311.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw312.itm~ ~override\biw312.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw313.itm~ ~override\biw313.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw321.itm~ ~override\biw321.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw322.itm~ ~override\biw322.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw323.itm~ ~override\biw323.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw331.itm~ ~override\biw331.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw332.itm~ ~override\biw332.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw333.itm~ ~override\biw333.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw411.itm~ ~override\biw411.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw412.itm~ ~override\biw412.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw421.itm~ ~override\biw421.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw422.itm~ ~override\biw422.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw431.itm~ ~override\biw431.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw432.itm~ ~override\biw432.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw511.itm~ ~override\biw511.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw512.itm~ ~override\biw512.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw513.itm~ ~override\biw513.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw521.itm~ ~override\biw521.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw522.itm~ ~override\biw522.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw523.itm~ ~override\biw523.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw531.itm~ ~override\biw531.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw532.itm~ ~override\biw532.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw533.itm~ ~override\biw533.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw541.itm~ ~override\biw541.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw542.itm~ ~override\biw542.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw543.itm~ ~override\biw543.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw551.itm~ ~override\biw551.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw552.itm~ ~override\biw552.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw553.itm~ ~override\biw553.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw611.itm~ ~override\biw611.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw612.itm~ ~override\biw612.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw621.itm~ ~override\biw621.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw622.itm~ ~override\biw622.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw631.itm~ ~override\biw631.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw632.itm~ ~override\biw632.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw711.itm~ ~override\biw711.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw712.itm~ ~override\biw712.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw721.itm~ ~override\biw721.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw722.itm~ ~override\biw722.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw731.itm~ ~override\biw731.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw732.itm~ ~override\biw732.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw741.itm~ ~override\biw741.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw742.itm~ ~override\biw742.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw751.itm~ ~override\biw751.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw752.itm~ ~override\biw752.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw811.itm~ ~override\biw811.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw821.itm~ ~override\biw821.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw831.itm~ ~override\biw831.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw911.itm~ ~override\biw911.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw921.itm~ ~override\biw921.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw931.itm~ ~override\biw931.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw1011.itm~ ~override\biw1011.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw1021.itm~ ~override\biw1021.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw1111.itm~ ~override\biw1111.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw1121.itm~ ~override\biw1121.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\biw1131.itm~ ~override\biw1131.itm~
+  SAY NAME2 @38
+
+COPY ~shmst\shmst\bick0101.itm~ ~override\bick0101.itm~
+  SAY NAME2 @039
+  SAY DESC @040
+
+COPY ~shmst\shmst\bick0102.itm~ ~override\bick0102.itm~
+  SAY NAME2 @039
+  SAY DESC @040
+
+COPY ~shmst\shmst\bick0103.itm~ ~override\bick0103.itm~
+  SAY NAME2 @039
+  SAY DESC @040
+
+COPY ~shmst\shmst\bick0104.itm~ ~override\bick0104.itm~
+  SAY NAME2 @039
+  SAY DESC @040
+
+COPY ~shmst\shmst\bick0105.itm~ ~override\bick0105.itm~
+  SAY NAME2 @039
+  SAY DESC @040
+
+COPY ~shmst\shmst\bick0201.itm~ ~override\bick0201.itm~
+  SAY NAME2 @039
+  SAY DESC @041
+
+COPY ~shmst\shmst\bick0202.itm~ ~override\bick0202.itm~
+  SAY NAME2 @039
+  SAY DESC @041
+
+COPY ~shmst\shmst\bick0301.itm~ ~override\bick0301.itm~
+  SAY NAME2 @039
+  SAY DESC @042
+
+COPY ~shmst\shmst\bick0302.itm~ ~override\bick0302.itm~
+  SAY NAME2 @039
+  SAY DESC @042
+
+COPY ~shmst\shmst\bick0303.itm~ ~override\bick0303.itm~
+  SAY NAME2 @039
+  SAY DESC @042
+
+COPY ~shmst\shmst\bick0401.itm~ ~override\bick0401.itm~
+  SAY NAME2 @039
+  SAY DESC @043
+
+COPY ~shmst\shmst\bick0402.itm~ ~override\bick0402.itm~
+  SAY NAME2 @039
+  SAY DESC @043
+
+COPY ~shmst\shmst\bick0501.itm~ ~override\bick0501.itm~
+  SAY NAME2 @039
+  SAY DESC @044
+
+COPY ~shmst\shmst\bick0502.itm~ ~override\bick0502.itm~
+  SAY NAME2 @039
+  SAY DESC @044
+
+COPY ~shmst\shmst\bick0503.itm~ ~override\bick0503.itm~
+  SAY NAME2 @039
+  SAY DESC @044
+
+COPY ~shmst\shmst\bick0601.itm~ ~override\bick0601.itm~
+  SAY NAME2 @039
+  SAY DESC @045
+
+COPY ~shmst\shmst\bick0602.itm~ ~override\bick0602.itm~
+  SAY NAME2 @039
+  SAY DESC @045
+
+COPY ~shmst\shmst\bick0701.itm~ ~override\bick0701.itm~
+  SAY NAME2 @039
+  SAY DESC @046
+
+COPY ~shmst\shmst\bick0702.itm~ ~override\bick0702.itm~
+  SAY NAME2 @039
+  SAY DESC @046
+
+COPY ~shmst\shmst\bick0801.itm~ ~override\bick0801.itm~
+  SAY NAME2 @039
+  SAY DESC @047
+
+COPY ~shmst\shmst\bick0901.itm~ ~override\bick0901.itm~
+  SAY NAME2 @039
+  SAY DESC @048
+
+COPY ~shmst\shmst\bick1001.itm~ ~override\bick1001.itm~
+  SAY NAME2 @039
+  SAY DESC @049
+
+COPY ~shmst\shmst\bick1101.itm~ ~override\bick1101.itm~
+  SAY NAME2 @039
+  SAY DESC @050
+
+COPY ~shmst\shmst\bick1102.itm~ ~override\bick1102.itm~
+  SAY NAME2 @039
+  SAY DESC @050
+
+COPY ~shmst\shmst\biam552.itm~ ~override\biam552.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam553.itm~ ~override\biam553.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam611.itm~ ~override\biam611.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam612.itm~ ~override\biam612.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam621.itm~ ~override\biam621.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam622.itm~ ~override\biam622.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam631.itm~ ~override\biam631.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam632.itm~ ~override\biam632.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam711.itm~ ~override\biam711.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam712.itm~ ~override\biam712.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam721.itm~ ~override\biam721.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam722.itm~ ~override\biam722.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam731.itm~ ~override\biam731.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam732.itm~ ~override\biam732.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam741.itm~ ~override\biam741.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam742.itm~ ~override\biam742.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam751.itm~ ~override\biam751.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam752.itm~ ~override\biam752.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam811.itm~ ~override\biam811.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam821.itm~ ~override\biam821.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam831.itm~ ~override\biam831.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam911.itm~ ~override\biam911.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam921.itm~ ~override\biam921.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam931.itm~ ~override\biam931.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam1011.itm~ ~override\biam1011.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam1021.itm~ ~override\biam1021.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam1111.itm~ ~override\biam1111.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam1121.itm~ ~override\biam1121.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam1131.itm~ ~override\biam1131.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam323.itm~ ~override\biam323.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam331.itm~ ~override\biam331.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam332.itm~ ~override\biam332.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam333.itm~ ~override\biam333.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam411.itm~ ~override\biam411.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam412.itm~ ~override\biam412.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam421.itm~ ~override\biam421.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam422.itm~ ~override\biam422.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam431.itm~ ~override\biam431.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam432.itm~ ~override\biam432.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam511.itm~ ~override\biam511.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam512.itm~ ~override\biam512.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam513.itm~ ~override\biam513.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam521.itm~ ~override\biam521.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam522.itm~ ~override\biam522.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam523.itm~ ~override\biam523.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam531.itm~ ~override\biam531.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam532.itm~ ~override\biam532.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam533.itm~ ~override\biam533.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam542.itm~ ~override\biam542.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam543.itm~ ~override\biam543.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam161.itm~ ~override\biam161.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam162.itm~ ~override\biam162.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam163.itm~ ~override\biam163.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam164.itm~ ~override\biam164.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam165.itm~ ~override\biam165.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam171.itm~ ~override\biam171.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam172.itm~ ~override\biam172.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam173.itm~ ~override\biam173.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam174.itm~ ~override\biam174.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam175.itm~ ~override\biam175.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam181.itm~ ~override\biam181.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam182.itm~ ~override\biam182.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam183.itm~ ~override\biam183.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam184.itm~ ~override\biam184.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam185.itm~ ~override\biam185.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam211.itm~ ~override\biam211.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam212.itm~ ~override\biam212.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam221.itm~ ~override\biam221.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam222.itm~ ~override\biam222.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam231.itm~ ~override\biam231.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam232.itm~ ~override\biam232.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam311.itm~ ~override\biam311.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam312.itm~ ~override\biam312.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam313.itm~ ~override\biam313.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam321.itm~ ~override\biam321.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam322.itm~ ~override\biam322.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam111.itm~ ~override\biam111.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam112.itm~ ~override\biam112.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam113.itm~ ~override\biam113.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam114.itm~ ~override\biam114.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam115.itm~ ~override\biam115.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam121.itm~ ~override\biam121.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam122.itm~ ~override\biam122.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam123.itm~ ~override\biam123.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam124.itm~ ~override\biam124.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam125.itm~ ~override\biam125.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam131.itm~ ~override\biam131.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam132.itm~ ~override\biam132.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam133.itm~ ~override\biam133.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam134.itm~ ~override\biam134.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam135.itm~ ~override\biam135.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam141.itm~ ~override\biam141.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam142.itm~ ~override\biam142.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam143.itm~ ~override\biam143.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam144.itm~ ~override\biam144.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam145.itm~ ~override\biam145.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam151.itm~ ~override\biam151.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam152.itm~ ~override\biam152.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam153.itm~ ~override\biam153.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam154.itm~ ~override\biam154.itm~
+  SAY NAME2 @55
+
+COPY ~shmst\shmst\biam155.itm~ ~override\biam155.itm~
+  SAY NAME2 @55
+
+
+////////////////////杂项///////////////////////////
+
+COPY ~shmst\shmst\biam000.itm~ ~override\biam000.itm~
+COPY ~shmst\shmst\biam001.itm~ ~override\biam001.itm~
+COPY ~shmst\shmst\biam002.itm~ ~override\biam002.itm~
+COPY ~shmst\shmst\biam181.eff~ ~override\biam181.eff~
+COPY ~shmst\shmst\biam182.eff~ ~override\biam182.eff~
+COPY ~shmst\shmst\biam183.eff~ ~override\biam183.eff~
+COPY ~shmst\shmst\biam184.eff~ ~override\biam184.eff~
+COPY ~shmst\shmst\biam185.eff~ ~override\biam185.eff~
+COPY ~shmst\shmst\biam542.eff~ ~override\biam542.eff~
+COPY ~shmst\shmst\biam543.eff~ ~override\biam543.eff~
+COPY ~shmst\shmst\biam552.eff~ ~override\biam552.eff~
+COPY ~shmst\shmst\biam553.eff~ ~override\biam553.eff~
+COPY ~shmst\shmst\biam741.eff~ ~override\biam741.eff~
+COPY ~shmst\shmst\biam742.eff~ ~override\biam742.eff~
+COPY ~shmst\shmst\biam751.eff~ ~override\biam751.eff~
+COPY ~shmst\shmst\biam752.eff~ ~override\biam752.eff~
+COPY ~shmst\shmst\biam811.eff~ ~override\biam811.eff~
+COPY ~shmst\shmst\biam821.eff~ ~override\biam821.eff~
+COPY ~shmst\shmst\biw542.eff~ ~override\biw542.eff~
+COPY ~shmst\shmst\biw543.eff~ ~override\biw543.eff~
+COPY ~shmst\shmst\biw552.eff~ ~override\biw552.eff~
+COPY ~shmst\shmst\biw553.eff~ ~override\biw553.eff~
+COPY ~shmst\shmst\biw741.eff~ ~override\biw741.eff~
+COPY ~shmst\shmst\biw742.eff~ ~override\biw742.eff~
+COPY ~shmst\shmst\biw751.eff~ ~override\biw751.eff~
+COPY ~shmst\shmst\biw752.eff~ ~override\biw752.eff~
+COPY ~shmst\shmst\biw811.eff~ ~override\biw811.eff~
+COPY ~shmst\shmst\biw821.eff~ ~override\biw821.eff~
+COPY ~shmst\shmst\biam121.eff~ ~override\biam121.eff~
+COPY ~shmst\shmst\biam122.eff~ ~override\biam122.eff~
+COPY ~shmst\shmst\biam123.eff~ ~override\biam123.eff~
+COPY ~shmst\shmst\biam124.eff~ ~override\biam124.eff~
+COPY ~shmst\shmst\biam125.eff~ ~override\biam125.eff~
+COPY ~shmst\shmst\biam131.eff~ ~override\biam131.eff~
+COPY ~shmst\shmst\biam132.eff~ ~override\biam132.eff~
+COPY ~shmst\shmst\biam133.eff~ ~override\biam133.eff~
+COPY ~shmst\shmst\biam134.eff~ ~override\biam134.eff~
+COPY ~shmst\shmst\biam135.eff~ ~override\biam135.eff~
+COPY ~shmst\shmst\biam141.eff~ ~override\biam141.eff~
+COPY ~shmst\shmst\biam142.eff~ ~override\biam142.eff~
+COPY ~shmst\shmst\biam143.eff~ ~override\biam143.eff~
+COPY ~shmst\shmst\biam144.eff~ ~override\biam144.eff~
+COPY ~shmst\shmst\biam145.eff~ ~override\biam145.eff~
+COPY ~shmst\shmst\biam151.eff~ ~override\biam151.eff~
+COPY ~shmst\shmst\biam152.eff~ ~override\biam152.eff~
+COPY ~shmst\shmst\biam153.eff~ ~override\biam153.eff~
+COPY ~shmst\shmst\biam154.eff~ ~override\biam154.eff~
+COPY ~shmst\shmst\biam155.eff~ ~override\biam155.eff~
+COPY ~shmst\shmst\biam161.eff~ ~override\biam161.eff~
+COPY ~shmst\shmst\biam162.eff~ ~override\biam162.eff~
+COPY ~shmst\shmst\biam163.eff~ ~override\biam163.eff~
+COPY ~shmst\shmst\biam164.eff~ ~override\biam164.eff~
+COPY ~shmst\shmst\biam165.eff~ ~override\biam165.eff~
+COPY ~shmst\shmst\biam171.eff~ ~override\biam171.eff~
+COPY ~shmst\shmst\biam172.eff~ ~override\biam172.eff~
+COPY ~shmst\shmst\biam173.eff~ ~override\biam173.eff~
+COPY ~shmst\shmst\biam174.eff~ ~override\biam174.eff~
+COPY ~shmst\shmst\biam175.eff~ ~override\biam175.eff~
+COPY ~shmst\shmst\biam111.eff~ ~override\biam111.eff~
+COPY ~shmst\shmst\biam112.eff~ ~override\biam112.eff~
+COPY ~shmst\shmst\biam113.eff~ ~override\biam113.eff~
+COPY ~shmst\shmst\biam114.eff~ ~override\biam114.eff~
+COPY ~shmst\shmst\biam115.eff~ ~override\biam115.eff~
+COPY ~shmst\shmst\bitp313a.spl~ ~override\bitp313a.spl~
+COPY ~shmst\shmst\bitp313.spl~ ~override\bitp313.spl~
+COPY ~shmst\shmst\bitp411.spl~ ~override\bitp411.spl~
+COPY ~shmst\shmst\bitp412.spl~ ~override\bitp412.spl~
+COPY ~shmst\shmst\bitp173.spl~ ~override\bitp173.spl~
+COPY ~shmst\shmst\bitp174.spl~ ~override\bitp174.spl~
+COPY ~shmst\shmst\bitp175.spl~ ~override\bitp175.spl~
+COPY ~shmst\shmst\bitp312.spl~ ~override\bitp312.spl~
+COPY ~shmst\shmst\bi1011.spl~ ~override\bi1011.spl~
+COPY ~shmst\shmst\biw100.itm~ ~override\biw100.itm~
+COPY ~shmst\shmst\bisp811.spl~ ~override\bisp811.spl~
+COPY ~shmst\shmst\bisp811a.spl~ ~override\bisp811a.spl~
+
+COPY ~shmst\noword~ ~override~
+
+
+AT_INTERACTIVE_EXIT ~shmst\readme.txt~

@@ -1,0 +1,27 @@
+2DA V1.0
+*
+           ABILITY    ICON       STRREF     MIN_LEV    MAX_LEVEL  NUM_ALLOWED PREREQUISITE EXCLUDED_BY ALIGNMENT_RESTRICT 
+1          GA_BI01    *          *          1          99         10          *            *           *                  
+2          GA_BI02    *          *          1          99         10          *            *           *                  
+3          GA_BI03    *          *          1          99         10          *            *           *                  
+4          GA_BI04    *          *          1          99         10          *            *           *                  
+5          GA_BI05    *          *          1          99         10          *            *           *                  
+6          GA_BI06    *          *          1          99         10          *            *           *                  
+7          GA_BI07    *          *          1          99         10          *            *           *                  
+8          GA_BI08    *          *          1          99         10          AP_BI15      *           *                  
+9          GA_BI09    *          *          1          99         10          GA_BI08      *           *                  
+10         AP_BI10    *          *          1          99         10          *            *           *                  
+11         AP_BI11    *          *          1          99         10          AP_BI10      *           *                  
+12         AP_BI12    *          *          1          99         10          AP_BI11      *           *                  
+13         AP_BI13    *          *          1          99         10          AP_BI12      *           *                  
+14         AP_BI14    *          *          1          99         10          AP_BI13      *           *                  
+15         AP_BI15    *          *          1          99         10          AP_BI14      *           *                  
+16         GA_BI17    *          *          1          99         10          GA_BI09      *           *                  
+17         GA_BI18    *          *          1          99         1           GA_BI17      *           *                  
+18         *          *          *          1          99         1           *            *           *                  
+19         *          *          *          1          99         1           *            *           *                  
+20         *          *          *          1          99         1           *            *           *                  
+21         *          *          *          *          *          *           *            *           *                  
+22         *          *          *          *          *          *           *            *           *                  
+23         *          *          *          *          *          *           *            *           *                  
+24         *          *          *          *          *          *           *            *           *                  
